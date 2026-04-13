@@ -1,0 +1,8 @@
+{
+  "schema": "./lib/db/src/schema/orders.ts",
+  "out": "./drizzle",
+  "dialect": "postgresql",
+  "dbCredentials": {
+    "url": "postgresql://neondb_owner:npg_64NFrIeGfDXO@ep-super-darkness-anmyfcyi-pooler.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+  }
+}

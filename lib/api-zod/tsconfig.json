@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+<<<<<<< HEAD
+    "declaration": true,
+    "declarationMap": true,
+
+=======
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+>>>>>>> cf99d1414c8e837b04a773d6a0e41eb5745afea0
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src"]
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> cf99d1414c8e837b04a773d6a0e41eb5745afea0
